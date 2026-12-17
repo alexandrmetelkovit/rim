@@ -1,9 +1,9 @@
 .button-back {
-  width: 108px;
-  height: 24px;
+  width: 6.75rem;
+  height: 1.5rem;
   display: flex;
   align-items: center;
-  gap: 8px;
+  gap: 0.5rem;
   background-color: var(--color-bg-button-back);
   cursor: pointer;
   transition: 0.2s all ease-in;
@@ -18,7 +18,7 @@
 
   &__text {
     font-family: Karla, sans-serif;
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 700;
     color: var(--color-text-button-back);
   }

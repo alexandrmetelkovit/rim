@@ -50,6 +50,7 @@ export const FilterPanel = memo(
           onChange={(value) => {
             setNameInput(value);
           }}
+          className='filter-panel__input'
         />
 
         <div
@@ -62,18 +63,21 @@ export const FilterPanel = memo(
             value={filters.species}
             onChange={(value) => updateFilters('species', value)}
             placeholder={t('filters.speciesPlaceholder')}
+            className='filter-panel__select'
           />
           <Select
             options={GENDER_OPTIONS}
             value={filters.gender}
             onChange={(value) => updateFilters('gender', value)}
             placeholder={t('filters.genderPlaceholder')}
+            className='filter-panel__select'
           />
           <Select
             options={STATUS_OPTIONS}
             value={filters.status}
             onChange={(value) => updateFilters('status', value)}
             placeholder={t('filters.statusPlaceholder')}
+            className='filter-panel__select'
           />
         </div>
 

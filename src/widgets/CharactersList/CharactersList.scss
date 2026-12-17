@@ -1,18 +1,21 @@
 .characters-list {
-  min-width: 320px;
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 25px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5625rem;
+
+  > li {
+    width: 100%;
+    min-width: 0;
+  }
 
   &__error,
   &__empty {
-    font-size: 25px;
+    font-size: 1.5625rem;
     font-weight: 500;
     display: flex;
     justify-content: center;
-    margin: 304px 0;
+    margin: 19rem 0;
   }
 
   &__error {
@@ -28,28 +31,32 @@
   }
 
   &__end {
-    padding: 20px;
-    font-size: 25px;
+    padding: 1.25rem;
+    font-size: 1.5625rem;
     text-align: center;
     color: var(--color-text-black);
   }
 
-  @media (max-width: 768px) {
-    flex-direction: column;
+  @media (max-width: 1024px) {
+    padding: 0 1.5rem;
+    grid-template-columns: repeat(2, minmax(0, 31.25rem));
+    justify-content: center;
+    gap: 1.25rem;
   }
 
-  @media (max-width: 375px) {
-    flex-direction: column;
-    gap: 24px;
+  @media (max-width: 768px) {
+    grid-template-columns: minmax(0, 37.5rem);
+    gap: 1.5rem;
+
+    &__error,
+    &__empty,
+    &__end {
+      font-size: 1.25rem;
+    }
 
     &__error,
     &__empty {
-      font-size: 20px;
-      margin: 50px 0;
-    }
-
-    &__error {
-      color: var(--dead-status);
+      margin: 3.125rem 0;
     }
   }
 }

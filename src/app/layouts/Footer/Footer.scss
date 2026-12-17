@@ -1,13 +1,16 @@
 .footer {
-  min-width: 320px;
-  height: 60px;
+  min-height: 3.75rem;
   display: flex;
   justify-content: center;
   align-items: center;
   font-family: Karla, sans-serif;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 1.125rem;
   box-shadow: -2px 0 8px 2px var(--color-shadow-footer);
   background-color: var(--color-bg-footer);
   color: var(--color-text);
+
+  @media (max-width: 1024px) {
+    min-width: 23.4375rem;
+  }
 }
