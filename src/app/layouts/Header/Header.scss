@@ -1,6 +1,5 @@
 .header {
-  height: 60px;
-  padding: 5px;
+  min-height: 3.75rem;
   background-color: var(--color-bg-header);
   box-shadow: -2px 0 8px 2px var(--color-shadow-header);
 
@@ -8,6 +7,7 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    padding: 0.3125rem;
   }
 
   &__logo {
@@ -25,6 +25,15 @@
 
   &__actions {
     display: flex;
-    gap: 15px;
+    gap: 0.9375rem;
+  }
+
+  @media (max-width: 1024px) {
+    min-width: 23.4375rem;
+
+    &__info {
+      padding: 0.25rem 1.5rem;
+      gap: 0.625rem;
+    }
   }
 }

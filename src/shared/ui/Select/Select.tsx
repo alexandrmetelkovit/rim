@@ -21,6 +21,7 @@ interface SelectProps<T> {
   placeholder?: string;
   size?: SelectSize;
   OptionComponent?: ComponentType<DefaultOptionComponentProps<T>>;
+  className?: string;
 }
 
 const DefaultOptionComponent = <T,>({
@@ -35,7 +36,8 @@ export const Select = <T,>({
   onChange,
   placeholder,
   size = 'medium',
-  OptionComponent = DefaultOptionComponent
+  OptionComponent = DefaultOptionComponent,
+  className
 }: SelectProps<T>) => {
   const [isOpen, setIsOpen] = useState(false);
   const componentRef = useRef<HTMLDivElement | null>(null);
@@ -68,7 +70,7 @@ export const Select = <T,>({
 
   return (
     <div
-      className={classNames('select', `select_${size}`)}
+      className={classNames('select', `select_${size}`, className)}
       ref={componentRef}
     >
       <button

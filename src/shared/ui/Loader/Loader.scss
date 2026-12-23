@@ -1,4 +1,5 @@
 .loader {
+  margin: 0 auto;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -10,17 +11,17 @@
     animation: rotate 2s infinite;
   }
 
-  &--small {
-    width: 103px;
+  &_small {
+    width: 6.4375rem;
   }
 
-  &--medium {
-    width: 475px;
+  &_medium {
+    width: 29.6875rem;
   }
 
   &__text {
     font-family: Karla, sans-serif;
-    font-size: 18px;
+    font-size: 1.125rem;
     font-weight: 700;
     color: var(--color-text-loader);
   }
@@ -32,6 +33,13 @@
 
     to {
       transform: rotate(360deg);
+    }
+  }
+
+  @media (max-width: 768px) {
+    &__image {
+      width: 13.75rem;
+      height: 13.4375rem;
     }
   }
 }

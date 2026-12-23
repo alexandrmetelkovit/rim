@@ -11,6 +11,7 @@ interface TextInputProps {
   size?: 'small' | 'medium';
   placeholder?: string;
   LeftIcon?: ComponentType<SVGProps<SVGSVGElement>>;
+  className?: string;
 }
 
 export const TextInput = ({
@@ -20,7 +21,8 @@ export const TextInput = ({
   size = 'medium',
   placeholder,
   onChange,
-  LeftIcon
+  LeftIcon,
+  className
 }: TextInputProps) => {
   const handleChangeValue = (event: ChangeEvent<HTMLInputElement>) => {
     onChange(event.target.value);
@@ -35,7 +37,8 @@ export const TextInput = ({
       className={classNames(
         'text-input',
         `text-input_${variant}`,
-        `text-input_${size}`
+        `text-input_${size}`,
+        className
       )}
     >
       {LeftIcon && (
@@ -66,7 +69,7 @@ export const TextInput = ({
           aria-label='Clear input'
         >
           <SearchClearIcon
-            className='text-input__icon'
+            className='text-input__clear'
             aria-hidden='true'
           />
         </button>

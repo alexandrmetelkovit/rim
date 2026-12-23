@@ -51,6 +51,7 @@ export const CharactersList = ({
   if (isEmpty) {
     return <span className='characters-list__empty'>🤷‍♂️ {t('list.empty')}</span>;
   }
+
   return (
     <>
       <ol className='characters-list'>

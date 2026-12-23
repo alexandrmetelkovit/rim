@@ -136,6 +136,11 @@
   /* bg icon BUTTON-BACK */
   --color-bg-icon-button-back: #000;
 
+	/* FILTER-PANEL */
+	--color-bg-button-filter: #e3f2fd;
+  --color-text-button-filter: #2196f3;
+
+
   /* status  */
   --dead-status: #df0000;
   --alive-status: #12b800;
@@ -281,4 +286,8 @@
 
   /* bg icon BUTTON-BACK dark */
   --color-bg-icon-button-back: #fff;
+
+	/* FILTER-PANEL */
+	--color-bg-button-filter: #1e3a5f;
+  --color-text-button-filter: #64b5f6;
 }
